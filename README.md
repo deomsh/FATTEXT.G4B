@@ -164,7 +164,7 @@ First published version
 <img width="1440" height="800" alt="FATTEXT G4B Going to last line with End after CTRL+T to Toggle to Edit mode" src="https://github.com/user-attachments/assets/ec58604b-de00-40ca-9d32-6c190b98a806" />
 
 #### Editing very long lines: split in parts
-<img width="1444" height="801" alt="FATTEXT G4B Long lines split in parts if editing" src="https://github.com/user-attachments/assets/b2e32cee-997a-4043-9de6-9081b96c3216" />
+<img width="1442" height="802" alt="FATTEXT G4B Long lines split in parts if editing" src="https://github.com/user-attachments/assets/c79217c1-251b-4139-aa3c-e8e16d12d648" />
 
 #### Joined Lines backwards
 <img width="1443" height="800" alt="FATTEXT G4B Parts of Long lines joint backwards after editing" src="https://github.com/user-attachments/assets/738d5280-256c-4d9b-a7f0-203b3d4a46c0" />
