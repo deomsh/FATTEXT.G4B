@@ -23,7 +23,7 @@
 - Convert text file type to MS-DOS (default), Unix or (old) Mac
 - Change color: 28 presets available - original color restored after closing
 - Change graphicsmode (640x480 only, 25 lines used) - original color/ graphicsmode restored after closing
-- Saving of configuration and file-history to FATTEXT.DAT
+- Saving of configuration, last active line and file-history to FATTEXT.DAT (to variables only if FATTEXT.G4B-volume is read-only)
 - Inline help and menu specific Help pages
 - Usual keybard shortcuts available
 - Repair of text files with 'mixed' End Of Line markers possible
@@ -97,5 +97,68 @@ First published version
 ### SCREENSHOTS
 <img width="666" height="547" alt="FATTEXT G4B 2 0 version and textstat" src="https://github.com/user-attachments/assets/46b138b0-5a9f-4a62-872e-cd7ef2468606" />
 
+#### First screen if FATTEXT.G4B is used without filename
+<img width="1445" height="827" alt="FATTEXT G4B Main screen after opening without file" src="https://github.com/user-attachments/assets/47bd65dc-91d5-4951-ab3b-1216a7bd3e91" />
 
+#### Inline Help of Main menu after F1
+<img width="1443" height="805" alt="FATTEXT G4B Inline Help Main screen" src="https://github.com/user-attachments/assets/25a68370-8c2f-4f99-9048-8eb0dfa61858" />
 
+#### Inline Help of Graphics menu after F1
+<img width="1444" height="806" alt="FATTEXT G4B Inline Help Graphics menu" src="https://github.com/user-attachments/assets/d3611dc8-59ed-4f50-a852-becf64c242a0" />
+
+#### Best choice in Color menu
+<img width="1443" height="814" alt="FATTEXT G4B Choose color in Graphics menu" src="https://github.com/user-attachments/assets/6466e3a7-fb3c-411c-8167-2e7153b9c96d" />
+
+#### Starting writing New file
+<img width="1444" height="834" alt="FATTEXT G4B Writing New file" src="https://github.com/user-attachments/assets/848157e3-443f-40e5-b329-1daa0e38a0a5" />
+
+#### Inline Help of Write menu after F1
+<img width="1446" height="807" alt="FATTEXT G4B Inline Help for Write menu" src="https://github.com/user-attachments/assets/973944fc-f43c-48b2-9811-f82318bd3feb" />
+
+#### Saving of New file
+<img width="1445" height="822" alt="FATTEXT G4B Saving New file" src="https://github.com/user-attachments/assets/5c9321b1-4165-422b-808f-20deeab930bb" />
+
+#### Saving of New file after FILE
+<img width="1446" height="811" alt="FATTEXT G4B Saving New file after filename" src="https://github.com/user-attachments/assets/ce0ad186-1e96-47bd-9d88-84c3cf0ad0a0" />
+
+#### Saving of New file after Saving
+<img width="1444" height="815" alt="FATTEXT G4B Saving New file after saving" src="https://github.com/user-attachments/assets/b4711f84-d41e-41d2-8405-2b2d3f1d580f" />
+
+#### Inline Help of Edit menu after F1
+<img width="1441" height="808" alt="FATTEXT G4B Inline Help Edit menu" src="https://github.com/user-attachments/assets/03ea06c6-99ae-48c6-85ad-92aece42e80d" />
+
+#### Editing of an existing Line
+<img width="1437" height="813" alt="FATTEXT G4B Editing a line" src="https://github.com/user-attachments/assets/8b07eef2-f106-425a-b54d-313fe14d896e" />
+
+#### Writing more than one Line from Edit menu
+<img width="1448" height="816" alt="FATTEXT G4B Writing lines from Edit menu" src="https://github.com/user-attachments/assets/74bc25a2-22e5-4a1e-85cf-f64bfc3e2b7c" />
+
+#### Choices to leave writing Lines
+<img width="1447" height="815" alt="FATTEXT G4B Choices to leave Writing lines from Edit menu" src="https://github.com/user-attachments/assets/b7e1672a-3062-491a-a74f-420122a9444a" />
+
+#### Saving changes to existing file
+<img width="1442" height="822" alt="FATTEXT G4B Saving changes to existing file" src="https://github.com/user-attachments/assets/f05e683a-58cd-4ec2-81dd-fc4b6e7ed46f" />
+
+#### First screen if FATTEXT.G4B is used with filename: always opening in Edit mode
+<img width="1442" height="798" alt="FATTEXT G4B Opening existing file in Edit mode" src="https://github.com/user-attachments/assets/2d780e4a-7edb-4390-8c47-edecb35a88f3" />
+
+#### Dialog to Find phrase in text
+<img width="1441" height="799" alt="FATTEXT G4B Before Find " src="https://github.com/user-attachments/assets/4951ede1-f8bd-4eb8-a148-072a1db9a188" />
+
+#### Foundnd phrase in text: highlighted
+<img width="1441" height="802" alt="FATTEXT G4B After Find " src="https://github.com/user-attachments/assets/24fc29d3-fe11-429b-a182-d852fed95bfe" />
+
+#### Use a Next after finding first phrase
+<img width="1440" height="799" alt="FATTEXT G4B After a few Next after first Find " src="https://github.com/user-attachments/assets/ecec4562-66d3-491e-9e2c-be38c6f60e5f" />
+
+#### Dialog to Replace found phrase with new phrase
+<img width="1442" height="819" alt="FATTEXT G4B Replacing found 64 MB with 256 MB" src="https://github.com/user-attachments/assets/d9ef29d9-1921-4fed-bd4d-4b48a5d907ac" />
+
+#### Result after Replace found phrase with new phrase
+<img width="1442" height="819" alt="FATTEXT G4B After replacing found 64 MB with 256 MB" src="https://github.com/user-attachments/assets/efac45ec-f0f0-4670-9c6a-f48c0e828552" />
+
+#### Open dialog with History
+<img width="1441" height="799" alt="FATTEXT G4B Open dialog with History" src="https://github.com/user-attachments/assets/b1430bdd-dcb9-4e3a-a499-7967089ea909" />
+
+#### View file after Toggle to Read-only mode and pressing '3' from History above
+<img width="1441" height="800" alt="FATTEXT G4B Openend in Read-only mode from History" src="https://github.com/user-attachments/assets/10f0cedc-9a79-4688-b1b9-70006c37f058" />
