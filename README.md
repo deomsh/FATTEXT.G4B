@@ -165,5 +165,6 @@ First published version
 
 #### Editing very long lines: split in parts
 <img width="1444" height="801" alt="FATTEXT G4B Long lines split in parts if editing" src="https://github.com/user-attachments/assets/b2e32cee-997a-4043-9de6-9081b96c3216" />
+
 #### Joined Lines backwards
 <img width="1443" height="800" alt="FATTEXT G4B Parts of Long lines joint backwards after editing" src="https://github.com/user-attachments/assets/738d5280-256c-4d9b-a7f0-203b3d4a46c0" />
