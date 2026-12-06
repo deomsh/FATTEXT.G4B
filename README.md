@@ -106,7 +106,7 @@ First published version
 #### Inline Help of Graphics menu after F1
 <img width="1444" height="806" alt="FATTEXT G4B Inline Help Graphics menu" src="https://github.com/user-attachments/assets/d3611dc8-59ed-4f50-a852-becf64c242a0" />
 
-#### Best choice in Color menu
+#### Good choice in Color menu
 <img width="1443" height="814" alt="FATTEXT G4B Choose color in Graphics menu" src="https://github.com/user-attachments/assets/6466e3a7-fb3c-411c-8167-2e7153b9c96d" />
 
 #### Starting writing New file
@@ -145,14 +145,14 @@ First published version
 #### Dialog to Find phrase in text
 <img width="1441" height="799" alt="FATTEXT G4B Before Find " src="https://github.com/user-attachments/assets/4951ede1-f8bd-4eb8-a148-072a1db9a188" />
 
-#### Foundnd phrase in text: highlighted
+#### Found phrase in text: highlighted
 <img width="1441" height="802" alt="FATTEXT G4B After Find " src="https://github.com/user-attachments/assets/24fc29d3-fe11-429b-a182-d852fed95bfe" />
 
-#### Use a Next after finding first phrase
+#### Use of Next after finding first phrase
 <img width="1440" height="799" alt="FATTEXT G4B After a few Next after first Find " src="https://github.com/user-attachments/assets/ecec4562-66d3-491e-9e2c-be38c6f60e5f" />
 
 #### Dialog to Replace found phrase with new phrase
-<img width="1442" height="819" alt="FATTEXT G4B Replacing found 64 MB with 256 MB" src="https://github.com/user-attachments/assets/d9ef29d9-1921-4fed-bd4d-4b48a5d907ac" />
+<img width="1441" height="823" alt="FATTEXT G4B Replacing found 64 MB by 256 MB" src="https://github.com/user-attachments/assets/9c7dceaf-7d65-43bb-b8de-f0d5d715a987" />
 
 #### Result after Replace found phrase with new phrase
 <img width="1442" height="819" alt="FATTEXT G4B After replacing found 64 MB with 256 MB" src="https://github.com/user-attachments/assets/efac45ec-f0f0-4670-9c6a-f48c0e828552" />
