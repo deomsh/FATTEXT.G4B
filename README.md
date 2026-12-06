@@ -130,10 +130,7 @@ First published version
 #### Editing of an existing Line
 <img width="1437" height="813" alt="FATTEXT G4B Editing a line" src="https://github.com/user-attachments/assets/8b07eef2-f106-425a-b54d-313fe14d896e" />
 
-#### Writing more than one Line from Edit menu
-<img width="1448" height="816" alt="FATTEXT G4B Writing lines from Edit menu" src="https://github.com/user-attachments/assets/74bc25a2-22e5-4a1e-85cf-f64bfc3e2b7c" />
-
-#### Choices to leave writing Lines
+#### Writing more than one Line from Edit menu and choices to leave writing Lines
 <img width="1447" height="815" alt="FATTEXT G4B Choices to leave Writing lines from Edit menu" src="https://github.com/user-attachments/assets/b7e1672a-3062-491a-a74f-420122a9444a" />
 
 #### Saving changes to existing file
