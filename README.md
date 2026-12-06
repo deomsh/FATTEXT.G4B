@@ -159,3 +159,11 @@ First published version
 
 #### View file after Toggle to Read-only mode and pressing '3' from History above
 <img width="1441" height="800" alt="FATTEXT G4B Openend in Read-only mode from History" src="https://github.com/user-attachments/assets/10f0cedc-9a79-4688-b1b9-70006c37f058" />
+
+#### Going to last Line with End after toogle to Edit mode with Ctrl+T: heavy scripting because of maximum of 2048 active lines in Grub4Dos
+<img width="1440" height="800" alt="FATTEXT G4B Going to last line with End after CTRL+T to Toggle to Edit mode" src="https://github.com/user-attachments/assets/ec58604b-de00-40ca-9d32-6c190b98a806" />
+
+#### Editing very long lines: split in parts
+<img width="1444" height="801" alt="FATTEXT G4B Long lines split in parts if editing" src="https://github.com/user-attachments/assets/b2e32cee-997a-4043-9de6-9081b96c3216" />
+#### Joined Lines backwards
+<img width="1443" height="800" alt="FATTEXT G4B Parts of Long lines joint backwards after editing" src="https://github.com/user-attachments/assets/738d5280-256c-4d9b-a7f0-203b3d4a46c0" />
