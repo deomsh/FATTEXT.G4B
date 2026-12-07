@@ -106,11 +106,12 @@ First published version
 #### Inline Help of Graphics menu after F1
 <img width="1444" height="806" alt="FATTEXT G4B Inline Help Graphics menu" src="https://github.com/user-attachments/assets/d3611dc8-59ed-4f50-a852-becf64c242a0" />
 
-#### Good choice in Color menu [BTW on Github screenshots colors are not visible as 'glowing'
+#### Good choice in Color menu
 <img width="1443" height="814" alt="FATTEXT G4B Choose color in Graphics menu" src="https://github.com/user-attachments/assets/6466e3a7-fb3c-411c-8167-2e7153b9c96d" />
 
 #### Starting writing New file
 <img width="1444" height="834" alt="FATTEXT G4B Writing New file" src="https://github.com/user-attachments/assets/848157e3-443f-40e5-b329-1daa0e38a0a5" />
+BTW on Github screenshots colors are not 'glowing'
 
 #### Inline Help of Write menu after F1
 <img width="1446" height="807" alt="FATTEXT G4B Inline Help for Write menu" src="https://github.com/user-attachments/assets/973944fc-f43c-48b2-9811-f82318bd3feb" />
