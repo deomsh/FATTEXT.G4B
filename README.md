@@ -170,7 +170,7 @@ First published version
 <img width="1443" height="800" alt="FATTEXT G4B Parts of Long lines joint backwards after editing" src="https://github.com/user-attachments/assets/738d5280-256c-4d9b-a7f0-203b3d4a46c0" />
 
 #### Choice for TAB placeholder during Validation
-<img width="1920" height="1084" alt="FATTEXT G4B 2 0 Validate TAB and use placeholder" src="https://github.com/user-attachments/assets/7863c9c4-3ae0-4fe1-8875-719451370671" />
+<img width="1919" height="1087" alt="FATTEXT G4B 2 0 Validate TAB and use placeholder" src="https://github.com/user-attachments/assets/f06190d7-0cdc-46bf-9c2f-00552bbf7f4b" />
 
 #### Example: search with re-use existing horizontal TAB placeholder from History [use ArrowUp in set /p command-line]
 <img width="1914" height="1088" alt="FATTEXT G4B 2 0 Resuse existing horizontal TAB placeholder from History  ArrowUp in set -p cmd" src="https://github.com/user-attachments/assets/1887a6e0-028d-4717-9c0c-d4ae02333746" />
