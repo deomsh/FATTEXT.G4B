@@ -172,6 +172,8 @@ First published version
 #### Choice for TAB placeholder during Validation
 <img width="1919" height="1087" alt="FATTEXT G4B 2 0 Validate TAB and use placeholder" src="https://github.com/user-attachments/assets/f06190d7-0cdc-46bf-9c2f-00552bbf7f4b" />
 
+<img width="1919" height="1087" alt="FATTEXT G4B 2 0 Validate TAB and use placeholder" src="https://github.com/user-attachments/assets/b6ef1921-9a3b-4edc-b355-4f5219b2561a" />
+
 #### Example: search with re-use existing horizontal TAB placeholder from History [use ArrowUp in set /p command-line]
 <img width="1914" height="1088" alt="FATTEXT G4B 2 0 Resuse existing horizontal TAB placeholder from History  ArrowUp in set -p cmd" src="https://github.com/user-attachments/assets/1887a6e0-028d-4717-9c0c-d4ae02333746" />
 
