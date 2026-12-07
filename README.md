@@ -168,3 +168,15 @@ First published version
 
 #### Joined Lines backwards
 <img width="1443" height="800" alt="FATTEXT G4B Parts of Long lines joint backwards after editing" src="https://github.com/user-attachments/assets/738d5280-256c-4d9b-a7f0-203b3d4a46c0" />
+
+#### Choice for TAB placeholder during Validation
+<img width="1920" height="1084" alt="FATTEXT G4B 2 0 Validate TAB and use placeholder" src="https://github.com/user-attachments/assets/7863c9c4-3ae0-4fe1-8875-719451370671" />
+
+#### Example: search with re-use existing horizontal TAB placeholder from History [use ArrowUp in set /p command-line]
+<img width="1914" height="1088" alt="FATTEXT G4B 2 0 Resuse existing horizontal TAB placeholder from History  ArrowUp in set -p cmd" src="https://github.com/user-attachments/assets/1887a6e0-028d-4717-9c0c-d4ae02333746" />
+
+#### Example: delete or re-use existing horizontal TAB placeholder from History [for re-use ArrowUp in set /p command-line and Join Lines backwards]
+<img width="1916" height="1088" alt="FATTEXT G4B 2 0 Delete and Resuse existing horizontal TAB placeholder from History  ArrowUp in set -p cmd and Join lines backwards" src="https://github.com/user-attachments/assets/574a2006-af42-42b4-b21c-69dbb2b2ba54" />
+
+#### Saving horizontal TAB placeholder correctly as 0x09
+<img width="1417" height="524" alt="FATTEXT G4B 2 0 saving horizontal TAB placeholder correct as 0x09" src="https://github.com/user-attachments/assets/3e5de877-661c-4a2e-b658-f72328032cb3" />
