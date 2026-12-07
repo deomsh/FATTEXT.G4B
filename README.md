@@ -106,7 +106,7 @@ First published version
 #### Inline Help of Graphics menu after F1
 <img width="1444" height="806" alt="FATTEXT G4B Inline Help Graphics menu" src="https://github.com/user-attachments/assets/d3611dc8-59ed-4f50-a852-becf64c242a0" />
 
-#### Good choice in Color menu
+#### Good choice in Color menu [BTW on Github screenshots colors are not visible as 'glowing'
 <img width="1443" height="814" alt="FATTEXT G4B Choose color in Graphics menu" src="https://github.com/user-attachments/assets/6466e3a7-fb3c-411c-8167-2e7153b9c96d" />
 
 #### Starting writing New file
@@ -180,3 +180,6 @@ First published version
 
 #### Saving horizontal TAB placeholder correctly as 0x09
 <img width="1417" height="524" alt="FATTEXT G4B 2 0 saving horizontal TAB placeholder correct as 0x09" src="https://github.com/user-attachments/assets/3e5de877-661c-4a2e-b658-f72328032cb3" />
+
+#### Better color example using png (max)
+<img width="1438" height="798" alt="FATTEXT G4B REAL COLOR" src="https://github.com/user-attachments/assets/29d6e18f-bddc-4101-a560-b656337e7cd4" />
